@@ -1,0 +1,2 @@
+lucia;1;no
+carlos;2020;no
